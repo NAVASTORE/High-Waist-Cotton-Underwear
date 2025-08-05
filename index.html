@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIGH WAIST COTTON UNDERWEAR | FASHION.ID</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'blush-pink': '#F9D5D3',
+                        'white-smoke': '#F5F5F5',
+                        'charcoal': '#333333',
+                        'dusty-rose': '#D8A7A7',
+                        'accent-white': '#ffffff',
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: 0, transform: 'translateY(10px)' },
+                            '100%': { opacity: 1, transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+        .header {
+            background-image: linear-gradient(120deg, rgba(249,213,211,0.9) 0%, rgba(216,167,167,0.85) 100%);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+        }
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 70px;
+            height: 3px;
+            background: #D8A7A7;
+            border-radius: 3px;
+        }
+        .bg-glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        }
+        .product-card {
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .promo-badge {
+            position: absolute;
+            top: 15px;
+            right: -45px;
+            width: 180px;
+            padding: 8px 0;
+            background: #333;
+            color: #fff;
+            text-align: center;
+            transform: rotate(45deg);
+            font-weight: bold;
+            letter-spacing: 1px;
+            font-size: 0.75rem;
+        }
+        .social-proof-popup {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            animation: slideIn 0.5s forwards, fadeOut 0.5s 4.5s forwards;
+            border-left: 3px solid #D8A7A7;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; transform: translateX(100%); }
+        }
+        .gallery-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .feature-box {
+            transition: all 0.3s ease;
+        }
+        .feature-box:hover {
+            background-color: #fcf5f5;
+        }
+        .step-container::before {
+            content: "";
+            position: absolute;
+            height: 100%;
+            width: 2px;
+            background: #F9D5D3;
+            left: 24px;
+            top: 10px;
+        }
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 200%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+            animation: shimmer 2s infinite;
+        }
+        @keyframes shimmer {
+            100% {
+                left: 100%;
+            }
+        }
+        .price-card {
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+        }
+        .price-card:hover {
+            transform: translateY(-8px);
+            border: 1px solid #F9D5D3;
+        }
+        .recommended {
+            box-shadow: 0 10px 30px rgba(216, 167, 167, 0.4);
+            border: 1px solid #F9D5D3;
+            position: relative;
+            z-index: 10;
+        }
+        .recommended::before {
+            content: "TERPOPULER";
+            position: absolute;
+            top: -12px;
+            right: 30px;
+            background: #D8A7A7;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 3px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .shimmer-cta {
+            animation: pulse 2s infinite; 
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(248, 180, 180, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(248, 180, 180, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(248, 180, 180, 0); }
+        }
+    </style>
+</head>
+<body class="bg-white-smoke">
+
+<!-- Header Section -->
+<header class="header py-6 px-4 md:px-12 lg:px-24">
+    <div class="container mx-auto">
+        <nav class="flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+                    <i class="fas fa-crown text-blush-pink text-xl"></i>
+                </div>
+                <h1 class="text-2xl font-bold font-heading text-charcoal">FASHION.<span class="text-dusty-rose">ID</span></h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="font-body font-medium text-charcoal hover:text-blush-pink transition">Beranda</a>
+                <a href="#produk" class="font-body font-medium text-charcoal hover:text-blush-pink transition">Produk</a>
+                <a href="#manfaat" class="font-body font-medium text-charcoal hover:text-blush-pink transition">Manfaat</a>
+                <a href="#harga" class="font-body font-medium text-charcoal hover:text-blush-pink transition">Harga</a>
+                <a href="#pesan" class="font-body font-medium text-charcoal hover:text-blush-pink transition">Pesan</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/6285236699497" target="_blank" class="bg-dusty-rose text-white py-2 px-4 rounded-full flex items-center hover:bg-blush-pink transition">
+                    <i class="fab fa-whatsapp mr-2"></i>
+                    <span class="hidden sm:inline">Pesan via WhatsApp</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative py-12 md:py-24 px-4 overflow-hidden" style="background-image: linear-gradient(120deg, rgba(249,213,211,0.7) 0%, rgba(216,167,167,0.65) 100%);">
+    <div class="absolute inset-0 bg-no-repeat bg-cover bg-center opacity-20" style="background-image: url('https://cdn.hotishop.com/image/1e338be70306c445f801556e38df6bc16db1ea9b-700.jpeg');"></div>
+    
+    <div class="container mx-auto relative max-w-6xl">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="text-center lg:text-left">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold leading-tight text-charcoal mb-4">
+                    <span class="text-blush-pink">Kenakan Nyaman:</span> High Waist Cotton Underwear Premium
+                </h1>
+                <p class="text-lg md:text-xl text-charcoal font-body mb-8 max-w-2xl opacity-90">
+                    Didesain dengan bahan katun lembut dan teknologi selangkangan antibakteri untuk kenyamanan harian yang sempurna.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6 justify-center lg:justify-start">
+                    <a href="#pesan" class="shimmer-cta bg-dusty-rose hover:bg-blush-pink text-white text-lg font-semibold px-8 py-4 rounded-full transition transform hover:scale-105 inline-flex items-center">
+                        <i class="fas fa-shopping-bag mr-2"></i> PESAN SEKARANG
+                    </a>
+                    <a href="#" class="text-charcoal font-semibold inline-flex items-center group">
+                        <i class="fas fa-play-circle text-dusty-rose group-hover:text-blush-pink text-2xl mr-2"></i>
+                        Lihat Video Produk
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex flex-wrap items-center justify-center lg:justify-start gap-6">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-check-circle text-blush-pink text-xl"></i>
+                        <span>100% Original</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-check-circle text-blush-pink text-xl"></i>
+                        <span>Gratis Ongkir</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-check-circle text-blush-pink text-xl"></i>
+                        <span>Garansi Kepuasan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-glass rounded-3xl p-6 shadow-xl">
+                    <img src="https://cdn.hotishop.com/image/1596f0bb43fa9805206e259167d72a12dc24a902-600.jpeg" alt="High Waist Cotton Underwear" class="mx-auto rounded-xl w-full max-w-md">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-blush-pink rounded-2xl p-4 shadow-lg">
+                    <div class="text-center">
+                        <p class="text-charcoal font-bold">Terjual</p>
+                        <p class="text-2xl font-heading font-bold text-charcoal">12.480+</p>
+                        <p class="text-sm">Dalam 3 Bulan Terakhir</p>
+                    </div>
+                </div>
+                <div class="absolute -top-6 -right-6 px-4 py-3 bg-dusty-rose text-white rounded-lg">
+                    <p class="font-semibold text-lg">Paling Laris!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Social Proof Section -->
+<section class="py-10">
+    <div class="container mx-auto px-4 max-w-7xl">
+        <h2 class="text-3xl font-bold font-heading text-center mb-12 text-charcoal">Dipercaya Oleh Ribuan Wanita Indonesia</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="text-center">
+                <div class="flex justify-center mb-3">
+                    <div class="w-16 h-16 rounded-full bg-blush-pink flex items-center justify-center">
+                        <i class="fas fa-heart text-white text-2xl"></i>
+                    </div>
+                </div>
+                <p class="text-3xl font-heading font-bold text-dusty-rose">98%</p>
+                <p class="text-charcoal">Kepuasan</p>
+            </div>
+            <div class="text-center">
+                <div class="flex justify-center mb-3">
+                    <div class="w-16 h-16 rounded-full bg-blush-pink flex items-center justify-center">
+                        <i class="fas fa-redo text-white text-2xl"></i>
+                    </div>
+                </div>
+                <p class="text-3xl font-heading font-bold text-dusty-rose">0.5%</p>
+                <p class="text-charcoal">Retur</p>
+            </div>
+            <div class="text-center">
+                <div class="flex justify-center mb-3">
+                    <div class="w-16 h-16 rounded-full bg-blush-pink flex items-center justify-center">
+                        <i class="fas fa-truck text-white text-2xl"></i>
+                    </div>
+                </div>
+                <p class="text-3xl font-heading font-bold text-dusty-rose">24</p>
+                <p class="text-charcoal">Jasa Pengiriman</p>
+            </div>
+            <div class="text-center">
+                <div class="flex justify-center mb-3">
+                    <div class="w-16 h-16 rounded-full bg-blush-pink flex items-center justify-center">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                </div>
+                <p class="text-3xl font-heading font-bold text-dusty-rose">4.9/5</p>
+                <p class="text-charcoal">Rating Pelanggan</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="manfaat" class="py-16 bg-white-smoke">
+    <div class="container mx-auto px-4 max-w-7xl">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading text-center mb-6 text-charcoal">Keunggulan Produk</h2>
+        <p class="text-center text-lg text-dusty-rose max-w-3xl mx-auto mb-14">
+            Desain premium, kenyamanan luar biasa, dan kualitas tak tertandingi dalam setiap detail.
+        </p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="feature-box bg-accent-white p-7 rounded-2xl shadow-sm">
+                <div class="w-16 h-16 rounded-2xl bg-white-smoke flex items-center justify-center mb-5">
+                    <i class="fas fa-leaf text-dusty-rose text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-charcoal mb-3">Bahan Katun Premium</h3>
+                <p class="text-gray-600">
+                    Dibuat dari 95% katun berkualitas tinggi yang lembut, ringan, dan menyerap keringat dengan sempurna.
+                </p>
+            </div>
+            
+            <div class="feature-box bg-accent-white p-7 rounded-2xl shadow-sm">
+                <div class="w-16 h-16 rounded-2xl bg-white-smoke flex items-center justify-center mb-5">
+                    <i class="fas fa-shield-alt text-dusty-rose text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-charcoal mb-3">Selangkangan Antibakteri</h3>
+                <p class="text-gray-600">
+                    Fitur antibakteri untuk melindungi area sensitif dan menjaga kebersihan setiap saat.
+                </p>
+            </div>
+            
+            <div class="feature-box bg-accent-white p-7 rounded-2xl shadow-sm">
+                <div class="w-16 h-16 rounded-2xl bg-white-smoke flex items-center justify-center mb-5">
+                    <i class="fas fa-cut text-dusty-rose text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-charcoal mb-3">Potongan Laser</h3>
+                <p class="text-gray-600">
+                    Teknologi potongan laser menghilangkan jahitan yang mengganggu dan mencegah bergeser saat dipakai.
+                </p>
+            </div>
+            
+            <div class="feature-box bg-accent-white p-7 rounded-2xl shadow-sm">
+                <div class="w-16 h-16 rounded-2xl bg-white-smoke flex items-center justify-center mb-5">
+                    <i class="fas fa-ruler text-dusty-rose text-3xl"></i>
+                </div>
+                <h3 class="text-xl font-heading font-bold text-charcoal mb-3">Ukuran Bebas</h3>
+                <p class="text-gray-600">
+                    Cocok untuk semua bentuk tubuh wanita (40 - 70 kg) dengan elastisitas yang optimal.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="produk" class="py-16 bg-white">
+    <div class="container mx-auto px-4 max-w-7xl">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading text-center mb-6 text-charcoal">Galeri Produk</h2>
+        <p class="text-center text-lg text-dusty-rose max-w-3xl mx-auto mb-14">
+            Lihat setiap detail sempurna dari High Waist Cotton Underwear kami.
+        </p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/1e338be70306c445f801556e38df6bc16db1ea9b-700.jpeg" alt="High Waist Cotton Underwear - Tampak Depan" class="w-full h-96 object-cover">
+            </div>
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/da4d5c948994ce6318666a525e4048cbf73476ef.jpeg" alt="High Waist Cotton Underwear - Tampak Belakang" class="w-full h-96 object-cover">
+            </div>
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/cfa091e08b104150a217666489457eed92808428.webp" alt="High Waist Cotton Underwear - Bahan Detail" class="w-full h-96 object-cover">
+            </div>
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/83a58bf258d219fa02f2e4921222be76fc5556a0.jpeg" alt="High Waist Cotton Underwear - Warna Cream" class="w-full h-96 object-cover">
+            </div>
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/b34c2cf4056742c17bfd7940a7c3f15e325059a7.jpeg" alt="High Waist Cotton Underwear - Warna Hitam" class="w-full h-96 object-cover">
+            </div>
+            <div class="gallery-item rounded-xl overflow-hidden">
+                <img src="https://cdn.hotishop.com/image/35c5ed0128c5fe4837a6ed6febecacbc9488fc86.jpeg" alt="High Waist Cotton Underwear - Detail Jahitan" class="w-full h-96 object-cover">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<div id="harga" class="py-4 bg-white-smoke"></div>
+<section class="py-16 bg-white-smoke">
+    <div class="container mx-auto px-4 max-w-7xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4 text-charcoal">Pilih Paket Terbaik Anda</h2>
+            <p class="text-lg text-dusty-rose">Diskon khusus untuk pembelian paket lebih banyak</p>
+            <div class="mt-6 bg-accent-white rounded-full py-2 px-4 inline-flex items-center">
+                <i class="fas fa-fire text-dusty-rose mr-2"></i>
+                <span class="text-charcoal font-medium">Penawaran Terbatas!</span>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+            <!-- Paket 5PCS -->
+            <div class="price-card bg-white rounded-xl p-8 shadow-lg relative">
+                <div class="mb-5 text-center">
+                    <h3 class="text-2xl font-heading font-bold text-charcoal mb-2">Paket 5PCS</h3>
+                    <p class="text-gray-600">(Pilihan Acak)</p>
+                </div>
+                
+                <div class="flex justify-center items-baseline my-6">
+                    <div class="text-gray-500 line-through text-xl mr-2">Rp 359.998</div>
+                    <div class="text-3xl font-heading font-bold text-dusty-rose">Rp 179.999</div>
+                </div>
+                
+                <p class="text-center font-semibold text-green-600 mb-6"><i class="fas fa-gift mr-2"></i>Hemat Rp 180.000!</p>
+                
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Dapatkan 5 Celana Dalam Premium</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Warna Acak (Hitam, Cokelat, Cream)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Ukuran Cocok untuk 40-70kg</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Gratis Pengiriman ke Seluruh Indonesia</span>
+                    </li>
+                </ul>
+                
+                <div class="text-center">
+                    <a href="#pesan" class="bg-blush-pink hover:bg-dusty-rose text-white text-lg font-bold py-4 px-8 rounded-full w-full inline-block">Pilih Paket Ini</a>
+                </div>
+            </div>
+            
+            <!-- Paket 10PCS (Recommended) -->
+            <div class="price-card bg-white rounded-xl p-8 shadow-lg relative recommended">
+                <div class="mb-5 text-center">
+                    <h3 class="text-2xl font-heading font-bold text-charcoal mb-2">Paket 10PCS</h3>
+                    <p class="text-gray-600">(Pilihan Acak - TERBAIK)</p>
+                </div>
+                
+                <div class="flex justify-center items-baseline my-6">
+                    <div class="text-gray-500 line-through text-xl mr-2">Rp 399.998</div>
+                    <div class="text-3xl font-heading font-bold text-dusty-rose">Rp 199.999</div>
+                </div>
+                
+                <p class="text-center font-semibold text-green-600 mb-6"><i class="fas fa-gift mr-2"></i>Hemat Rp 200.000 + Bonus!</p>
+                
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Dapatkan 10 Celana Dalam Premium</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Warna Acak (Hitam, Cokelat, Cream)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Bonus 1 Pembalut Reusable Premium</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Ukuran Cocok untuk 40-70kg</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-blush-pink mt-1 mr-2"></i>
+                        <span>Gratis Pengiriman Prioritas 1-3 hari</span>
+                    </li>
+                </ul>
+                
+                <div class="text-center">
+                    <a href="#pesan" class="shimmer-cta bg-dusty-rose hover:bg-blush-pink text-white text-lg font-bold py-4 px-8 rounded-full w-full inline-block">Pilih Paket Terbaik</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl mt-12 p-6 max-w-4xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="flex-1 text-center md:text-left mb-4 md:mb-0">
+                    <h4 class="font-bold text-lg text-charcoal">Penawaran Berakhir Dalam:</h4>
+                    <p class="text-dusty-rose">Stok promo terbatas! Sisa 32 paket</p>
+                </div>
+                
+                <div class="bg-blush-pink py-3 px-6 rounded-lg">
+                    <div id="countdown" class="flex space-x-4 font-heading font-bold text-xl text-white">
+                        <div><span id="hours">12</span><span class="text-sm uppercase font-normal">Jam</span></div>
+                        <div><span id="minutes">45</span><span class="text-sm uppercase font-normal">Menit</span></div>
+                        <div><span id="seconds">30</span><span class="text-sm uppercase font-normal">Detik</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Order Form -->
+<section id="pesan" class="py-16 px-4" style="background: linear-gradient(135deg, rgba(249,213,211,0.8) 0%, rgba(248, 235, 234, 0.9) 100%);">
+    <div class="container mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading text-center mb-4 text-charcoal">Form Pemesanan</h2>
+        <p class="text-center text-lg text-dusty-rose max-w-3xl mx-auto mb-14">
+            Isi form berikut untuk memesan produk High Waist Cotton Underwear premium
+        </p>
+        
+        <div class="bg-glass rounded-2xl shadow-xl p-6">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+                <div class="md:col-span-3 order-2 md:order-1">
+                    <!-- OrderOnline Embed Code -->
+                    <div class="ooef">
+                        <style>
+                            .orderonline-embed-form .form-group label {
+                                font-family: 'Roboto', sans-serif;
+                                font-weight: 500;
+                                color: #333;
+                                margin-bottom: 6px;
+                            }
+                            .orderonline-embed-form .form-control {
+                                border-radius: 12px;
+                                border: 1px solid #eee;
+                                padding: 14px;
+                                font-family: 'Roboto', sans-serif;
+                                box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+                                transition: all 0.3s;
+                            }
+                            .orderonline-embed-form .form-control:focus {
+                                border-color: #D8A7A7;
+                                box-shadow: 0 2px 12px rgba(216, 167, 167, 0.2);
+                                outline: none;
+                            }
+                            .orderonline-embed-form button[type="submit"] {
+                                background: linear-gradient(to right, #F9D5D3, #D8A7A7);
+                                border: none;
+                                border-radius: 12px;
+                                padding: 16px;
+                                font-family: 'Poppins', sans-serif;
+                                font-weight: 600;
+                                font-size: 18px;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                width: 100%;
+                                transition: all 0.3s;
+                                box-shadow: 0 4px 15px rgba(216, 167, 167, 0.4);
+                            }
+                            .orderonline-embed-form button[type="submit"]:hover {
+                                transform: translateY(-3px);
+                                box-shadow: 0 8px 20px rgba(216, 167, 167, 0.6);
+                            }
+                        </style>
+                        <div class="orderonline-embed-form" data-username="nava" data-product-slug="high-waist-cotton-underwear" id="oo-embed-form-high-waist-cotton-underwear-8158" data-origin="orderonline">
+                            <div class="ooef-loader ooef-bg">
+                                <div class="ooef-loading">
+                                    <div class="ooef-spinner"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-2 order-1 md:order-2">
+                    <div class="bg-accent-white rounded-xl p-6 h-full shadow-sm">
+                        <h3 class="text-xl font-heading font-bold text-charcoal mb-4">Mengapa Pesan dari Kami?</h3>
+                        
+                        <div class="space-y-5 mb-8">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-full bg-blush-pink flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-shield-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-charcoal mb-1">Garansi Kepuasan</h4>
+                                    <p class="text-gray-600 text-sm">100% uang kembali jika Anda tidak puas</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-full bg-blush-pink flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-lock text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-charcoal mb-1">Pembayaran Aman</h4>
+                                    <p class="text-gray-600 text-sm">Data pembayaran Anda dilindungi dengan enkripsi</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 rounded-full bg-blush-pink flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-clock text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-charcoal mb-1">Pengiriman Cepat</h4>
+                                    <p class="text-gray-600 text-sm">Order sekarang, barang dikirim hari ini</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-16 bg-white-smoke">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading text-center mb-4 text-charcoal">Pertanyaan yang Sering Diajukan</h2>
+        
+        <div class="mt-10 space-y-6">
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                <button class="flex items-center justify-between w-full p-6 text-left">
+                    <span class="text-lg font-medium text-charcoal">Berapa lama waktu pengiriman?</span>
+                    <i class="fas fa-chevron-down text-dusty-rose"></i>
+                </button>
+                <div class="px-6 pb-6">
+                    <p class="text-gray-600">
+                        Waktu pengiriman 1-3 hari kerja untuk area Jabodetabek dan 3-7 hari kerja untuk luar Jabodetabek. Pengiriman ekspress tersedia untuk paket 10PCS.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                <button class="flex items-center justify-between w-full p-6 text-left">
+                    <span class="text-lg font-medium text-charcoal">Bagaimana cara memilih ukuran?</span>
+                    <i class="fas fa-chevron-down text-dusty-rose"></i>
+                </button>
+                <div class="px-6 pb-6">
+                    <p class="text-gray-600">
+                        Produk kami merupakan ukuran bebas satu yang dapat meregang sesuai bentuk tubuh. Didesain khusus untuk wanita dengan berat 40-70kg. Untuk kenyamanan maksimal, kami menyarankan ukuran S/M untuk berat badan 40-55kg dan M/L untuk berat badan 55-70kg.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                <button class="flex items-center justify-between w-full p-6 text-left">
+                    <span class="text-lg font-medium text-charcoal">Bisakah memilih warna spesifik?</span>
+                    <i class="fas fa-chevron-down text-dusty-rose"></i>
+                </button>
+                <div class="px-6 pb-6">
+                    <p class="text-gray-600">
+                        Untuk harga paket ini, kami memberikan warna acak dengan kombinasi warna netral (hitam, cokelat, krem). Jika Anda ingin memilih warna tertentu, silakan hubungi kami via WhatsApp dengan biaya tambahan Rp 5.000 per pcs.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                <button class="flex items-center justify-between w-full p-6 text-left">
+                    <span class="text-lg font-medium text-charcoal">Bagaimana kebijakan garansi?</span>
+                    <i class="fas fa-chevron-down text-dusty-rose"></i>
+                </button>
+                <div class="px-6 pb-6">
+                    <p class="text-gray-600">
+                        Kami memberikan garansi 100% kepuasan dalam waktu 30 hari setelah penerimaan produk. Jika ada kerusakan, kekurangan, atau Anda merasa tidak puas, Anda bisa mengajukan pengembalian dana penuh. Silakan hubungi tim customer support kami untuk proses lebih lanjut.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Social Proof Popup Container -->
+<div id="socialProofContainer" class="fixed top-6 right-6 z-50 w-80 max-w-full"></div>
+
+<!-- OrderOnline Script -->
+<script>
+    if (typeof xLogError != 'function') {
+        var xLogError = function (error) {
+            var req = new XMLHttpRequest();
+            var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+            req.open('POST', 'https://api.orderonline.id/log', true);
+            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+            req.send(params);
+        };
+    }
+    try {
+        if (typeof xEmbedScript != 'function') {
+            var xEmbedScript = function () {
+                !function (w, d, e, v, id, t, s) {
+                    if (d.getElementById(id)) return;
+                    t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+                    s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+                }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+            };
+        }
+        if (typeof xEmbedInit != 'function') {
+            var xEmbedInit = function (w, n) {
+                if (w.ooe) return;
+                n = w.ooe = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+                if (!w._ooe) w._ooe = n;
+                n.push = n; n.loaded = !0; n.version = '8.0.4'; n.queue = [];
+            };
+        }
+        xEmbedInit(window);
+        ooe('setup', 'redirect', 'https://nava.orderonline.id');
+        ooe('init', '5f119cd08dcbdb2737678706', '6891a65407a231bd4906a181', '6891a65407a231bd4906a182', 'oo-embed-form-high-waist-cotton-underwear-8158', { "mode": "page", "action": "Klik untuk pemesanan", "title": "Form Pemesanan", "triggerPixel": true, "triggerGtm": true });
+        if (!window.jQuery) {
+            !function (w, d, e, v, id, t, s) {
+                if (d.getElementById(id)) return;
+                t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+                t.addEventListener('load', xEmbedScript);
+                s = d.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+        } else {
+            xEmbedScript();
+        }
+    } catch (e) {
+        xLogError(e);
+        throw e;
+    }
+</script>
+
+<!-- JavaScript for Popups and Interactions -->
+<script>
+    // Social Proof Notification System
+    document.addEventListener('DOMContentLoaded', function() {
+        // Customer data
+        const customerNames = ['Vina', 'Dina', 'Kartika', 'Lestari', 'Putri', 'Maya Sari', 'Rani', 'Permata'];
+        const customerCities = ['Jakarta', 'Surabaya', 'Bandung', 'Medan', 'Bekasi', 'Tangerang', 'Depok', 'Semarang'];
+        const avatars = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+        
+        // Social proof generator function
+        function generateSocialProof() {
+            const randomNameIndex = Math.floor(Math.random() * customerNames.length);
+            const randomCityIndex = Math.floor(Math.random() * customerCities.length);
+            const randomAvatarIndex = Math.floor(Math.random() * avatars.length);
+            const randomMinAgo = Math.floor(Math.random() * 15) + 1;
+            
+            const popup = document.createElement('div');
+            popup.className = 'social-proof-popup rounded-lg p-4 relative mb-4';
+            popup.setAttribute('aria-live', 'polite');
+            
+            popup.innerHTML = `
+                <div class="flex items-center">
+                    <div class="w-10 h-10 rounded-full bg-blush-pink flex items-center justify-center text-white font-bold text-lg mr-3">
+                        ${avatars[randomAvatarIndex]}
+                    </div>
+                    <div>
+                        <p class="font-medium">${customerNames[randomNameIndex]} dari ${customerCities[randomCityIndex]}</p>
+                        <p class="text-sm text-gray-600">baru saja memesan High Waist Cotton Underwear</p>
+                        <div class="text-xs text-gray-500 mt-1">${randomMinAgo} menit yang lalu</div>
+                    </div>
+                    <button class="ml-auto text-gray-400 hover:text-gray-600 transition" aria-label="Tutup notifikasi">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="mt-2 flex items-center text-xs text-blush-pink">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <span class="ml-2">5/5</span>
+                </div>
+            `;
+            
+            // Add event to close button
+            const closeBtn = popup.querySelector('button');
+            closeBtn.addEventListener('click', function() {
+                popup.style.animation = 'fadeOut 0.5s forwards';
+                setTimeout(() => popup.remove(), 500);
+            });
+            
+            // Add hover to pause animation
+            popup.addEventListener('mouseenter', function() {
+                popup.style.animationPlayState = 'paused';
+            });
+            
+            popup.addEventListener('mouseleave', function() {
+                popup.style.animationPlayState = 'running';
+            });
+            
+            document.getElementById('socialProofContainer').prepend(popup);
+            
+            // Auto remove after 5.5 seconds (total fade animation is 0.5s)
+            setTimeout(() => {
+                if (popup.parentNode) {
+                    popup.style.animation = 'fadeOut 0.5s forwards';
+                    setTimeout(() => popup.remove(), 500);
+                }
+            }, 5500);
+        }
+        
+        // Generate first popup after 3 seconds, then every 10 seconds
+        setTimeout(function() {
+            generateSocialProof();
+            
+            // Generate every 10 seconds
+            setInterval(generateSocialProof, 10000);
+        }, 3000);
+        
+        // Simulate countdown timer
+        function updateCountdown() {
+            let hours = document.getElementById('hours');
+            let minutes = document.getElementById('minutes');
+            let seconds = document.getElementById('seconds');
+            
+            let currentHours = parseInt(hours.textContent);
+            let currentMinutes = parseInt(minutes.textContent);
+            let currentSeconds = parseInt(seconds.textContent);
+            
+            if (currentSeconds > 0) {
+                currentSeconds--;
+            } else {
+                if (currentMinutes > 0) {
+                    currentMinutes--;
+                    currentSeconds = 59;
+                } else {
+                    if (currentHours > 0) {
+                        currentHours--;
+                        currentMinutes = 59;
+                        currentSeconds = 59;
+                    } else {
+                        // Reset timer
+                        currentHours = 12;
+                        currentMinutes = 0;
+                        currentSeconds = 0;
+                    }
+                }
+            }
+            
+            if (currentHours < 10) hours.textContent = '0' + currentHours;
+            else hours.textContent = currentHours;
+            
+            if (currentMinutes < 10) minutes.textContent = '0' + currentMinutes;
+            else minutes.textContent = currentMinutes;
+            
+            if (currentSeconds < 10) seconds.textContent = '0' + currentSeconds;
+            else seconds.textContent = currentSeconds;
+        }
+        
+        // Start counter
+        setInterval(updateCountdown, 1000);
+        
+        // Accordion for FAQ
+        document.querySelectorAll('.bg-white.rounded-xl.shadow-sm button').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>
